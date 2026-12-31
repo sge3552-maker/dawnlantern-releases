@@ -1,0 +1,8 @@
+{
+  "versionCode": 24,
+  "versionName": "2.4.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.4.0/dawnlantern_v24.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.4.0",
+  "notes": "진짜 HD-2D 일러스트 PNG 스프라이트 전면 교체 — 전리품 3종·스킬 VFX 5종·등불 원 링 (v2.3 코드 도형·굵은 먹선 100% 폐기)",
+  "force": false
+}
