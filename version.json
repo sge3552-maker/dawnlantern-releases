@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.6.1/dawnlantern_v27.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.6.1",
-  "notes": "자동 업데이트 수리(인터넷 권한 ON) · 활 영웅은 멀리서 3연사(1발→1발→부채꼴 3발)·가까이 붙으면 칼 베기 자동 전환 · 적 몸에 꽂히는 대각선 참격 선·흰 플래시·스쿼시 반동·넉백 강화 · HP 30% 이하일 때만 붉은 심박 경고",
+  "versionCode": 28,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.7.0/dawnlantern_v28.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.7.0",
+  "notes": "동양풍 병법·무예 두루마리 뽑기(펼쳐지는 한지 두루마리·금조각 메달리온·주홍 낙인) · 무예 스킬 4종(일섬·진지·돌격·만발 시우) · 6개국 계단 전수 23/23 통과 · 자동 업데이트",
   "force": false
 }
