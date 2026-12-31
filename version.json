@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.7.0/dawnlantern_v28.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.7.0",
-  "notes": "동양풍 병법·무예 두루마리 뽑기(펼쳐지는 한지 두루마리·금조각 메달리온·주홍 낙인) · 무예 스킬 4종(일섬·진지·돌격·만발 시우) · 6개국 계단 전수 23/23 통과 · 자동 업데이트",
+  "versionCode": 29,
+  "versionName": "2.8.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.8.0/dawnlantern_v29.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.8.0",
+  "notes": "스타일리쉬 베기·베이기(3연타 전진 스텝·초승달·발도 일섬·저스트 회피 반격·환영 난무) · 적 투사체 충전 예고·점선 조준선·고대비 탄환 · 적 스킬 원형·레인 바닥 예고 · 스타일 랭크 D→S · 꽃(화훼) 100% 제거(먹·금박·불씨) · 자동 업데이트",
   "force": false
 }
