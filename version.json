@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.5.0/dawnlantern_v25.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.5.0",
-  "notes": "일본 벚꽃 신사 맵 지형·물가 완벽 수정 — 연못·수로 전 픽셀 SOLID, 홍교만 실제 다리 모양으로 통행, 램프(신사 계단 좌·우) 정상 등반, 6개국 물가 재검수, 피격 빨간 화면 경고는 HP 30% 이하일 때만",
+  "versionCode": 26,
+  "versionName": "2.6.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.6.0/dawnlantern_v26.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.6.0",
+  "notes": "전장 확대 로밍 카메라 · 탁탁탁 3연타 베기·3타 광역 마무리 · 회피 대시 · 적 공격 예고→베기 · 스미어 프레임 · 색깔 필살기 필살기! 연출 · 연타 카운트·LV UP·판 보상 요약 · 꽃잎 뽑기 손맛 · 시작 3초 멈칫 수정",
   "force": false
 }
