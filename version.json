@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.6.0/dawnlantern_v26.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.6.0",
-  "notes": "전장 확대 로밍 카메라 · 탁탁탁 3연타 베기·3타 광역 마무리 · 회피 대시 · 적 공격 예고→베기 · 스미어 프레임 · 색깔 필살기 필살기! 연출 · 연타 카운트·LV UP·판 보상 요약 · 꽃잎 뽑기 손맛 · 시작 3초 멈칫 수정",
+  "versionCode": 27,
+  "versionName": "2.6.1",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.6.1/dawnlantern_v27.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.6.1",
+  "notes": "자동 업데이트 수리(인터넷 권한 ON) · 활 영웅은 멀리서 3연사(1발→1발→부채꼴 3발)·가까이 붙으면 칼 베기 자동 전환 · 적 몸에 꽂히는 대각선 참격 선·흰 플래시·스쿼시 반동·넉백 강화 · HP 30% 이하일 때만 붉은 심박 경고",
   "force": false
 }
