@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.8.0/dawnlantern_v29.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.8.0",
-  "notes": "스타일리쉬 베기·베이기(3연타 전진 스텝·초승달·발도 일섬·저스트 회피 반격·환영 난무) · 적 투사체 충전 예고·점선 조준선·고대비 탄환 · 적 스킬 원형·레인 바닥 예고 · 스타일 랭크 D→S · 꽃(화훼) 100% 제거(먹·금박·불씨) · 자동 업데이트",
+  "versionCode": 30,
+  "versionName": "2.9.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.0/dawnlantern_v30.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.0",
+  "notes": "UI 동선 개편(나라 선택 제거·시작→영웅 선택·뒤로가기→영웅 선택) · 이순신 3막 캠페인(한산도 1592→명량 1597→노량 1598) · 1-2 공성·수성(화포·화약수레·3갈래 차단) · Hell 저승사자 등불 베기 · 끝없는 밤(∞) · [스탯] Lv.1→10 MAX · 스킬 AUTO ON/OFF · 자동 평타 사거리 게이트 · 액션 캠 2.5× · 디지털 3호 BGM",
   "force": false
 }
