@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "2.9.3",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.3/dawnlantern_v33.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.3",
-  "notes": "바다·갑판 밖 하드 충돌 · 무기 아이템 6종(드랍·장착·교체·스탯·HUD) · 적 공격 모션·텔레그래프 강화 · 꽃잎/과잉 파티클 0 · 검술 12종 확대·이펙트 축소·참격 손맛 · MAX 스킬 카드 제외 · 등불 30초 후 자동 리위치 · 전 던전 마지막 보스(1-3 5패턴) · 최종보스전 등불 3개·경험치/하트/자석 드랍 · 고퀄 동양풍 스킬 엠블럼 · 등불 눈부심 제거 · 안드로이드 뒤로가기 정리 · HUD 겹침 4건 수리",
+  "versionCode": 34,
+  "versionName": "2.9.4",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.4/dawnlantern_v34.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.4",
+  "notes": "조선 사각 제등 전면 교체 · 출정 전 무기/검술 12종 로드아웃 · 전리품 주머니(클리어 귀속·패배 소멸) · 비급·보석 해금 · 데미지 숫자 인플레이션(1,280·12,400!) · 난이도 대폭 상향 · user://save_v294.json 영구 저장",
   "force": false
 }
