@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "2.9.4",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.4/dawnlantern_v34.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.4",
-  "notes": "조선 사각 제등 전면 교체 · 출정 전 무기/검술 12종 로드아웃 · 전리품 주머니(클리어 귀속·패배 소멸) · 비급·보석 해금 · 데미지 숫자 인플레이션(1,280·12,400!) · 난이도 대폭 상향 · user://save_v294.json 영구 저장",
+  "versionCode": 35,
+  "versionName": "2.9.5",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.5/dawnlantern_v35.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.5",
+  "notes": "로드아웃 전용 스킬 카드(전부 MAX 시 기본 버프 4종) · 데미지 숫자 일반 흰색 작게/크리만 노랑 · 조선 제등 51% 축소+코드 도형 0% · 무기 5등급(전설·신화 히든 스킬)+무기별 옵션+착용 외형 7종 · 카메라 줌 딱 2.0×",
   "force": false
 }
