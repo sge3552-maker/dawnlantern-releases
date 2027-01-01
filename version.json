@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "2.9.2",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.2/dawnlantern_v32.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.2",
-  "notes": "1-2 등불디펜스 전면 교체(판옥선 갑판·좌현/선수/우현 상륙·여명의 등불 항시 ON·등불 HP만·초 카운트다운 0·4파도) · 영웅 선택창 터치 수리(20:9 좌표 오프셋) · 영웅 머리 위 HP 바(하단 고정 HP 바 폐지) · 1-1 등불 1초 이내 점화/30초 수명 · 슬림 청은·옥백 검기 · TRUE 8방향 자세+조준 · 판옥선 레이어 셰이더(Normal·Roughness·SSS·Volumetric·Rain·Grading)",
+  "versionCode": 33,
+  "versionName": "2.9.3",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.3/dawnlantern_v33.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.3",
+  "notes": "바다·갑판 밖 하드 충돌 · 무기 아이템 6종(드랍·장착·교체·스탯·HUD) · 적 공격 모션·텔레그래프 강화 · 꽃잎/과잉 파티클 0 · 검술 12종 확대·이펙트 축소·참격 손맛 · MAX 스킬 카드 제외 · 등불 30초 후 자동 리위치 · 전 던전 마지막 보스(1-3 5패턴) · 최종보스전 등불 3개·경험치/하트/자석 드랍 · 고퀄 동양풍 스킬 엠블럼 · 등불 눈부심 제거 · 안드로이드 뒤로가기 정리 · HUD 겹침 4건 수리",
   "force": false
 }
