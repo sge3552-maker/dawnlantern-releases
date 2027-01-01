@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "2.9.5",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.5/dawnlantern_v35.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.5",
-  "notes": "로드아웃 전용 스킬 카드(전부 MAX 시 기본 버프 4종) · 데미지 숫자 일반 흰색 작게/크리만 노랑 · 조선 제등 51% 축소+코드 도형 0% · 무기 5등급(전설·신화 히든 스킬)+무기별 옵션+착용 외형 7종 · 카메라 줌 딱 2.0×",
+  "versionCode": 36,
+  "versionName": "2.9.6",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.6/dawnlantern_v36.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.6",
+  "notes": "$0 AAA 아트 전면 리마스터: AAA 검술 VFX 12종(4프레임 ADD) · 타이틀 키아트 · 1-1 내의원 마당 · 1-2 판옥선 갑판 · 1-3 먹귀 군주 원화/컷신/HP바 초상화 · 나전칠기 UI 키트 9-slice · 스킬 카드 아트 프레임 4종(쪽빛 은월·청자 대나무·흑요 진홍·황금 제등)",
   "force": false
 }
