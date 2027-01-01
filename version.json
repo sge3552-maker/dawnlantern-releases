@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "2.9.1",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.1/dawnlantern_v31.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.1",
-  "notes": "1-2 공성·수성 전면개편(성벽·성문·4파도·준비 5초·충차·화약병·불화살·소등병·망루 4기) · 공성 봉화 램프 3기(점화→망루 가동·감속·경감·3기 결계 ×1.6) · 이순신 기본 평타 제자리(전진 0px) · 전 스킬 순수 검술 4종(발도·벽력일섬·회전 참격·연환 난무) · 카드 선택 UI(검술 4장 2×2·공성 전술 5장) · 밸런스(1-1 140초·보스 HP ×2.7·50% 광폭화) · 반응형 HUD(우하단 대쉬+대형 스킬 4기·20:9) · 8방향 이동",
+  "versionCode": 32,
+  "versionName": "2.9.2",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.2/dawnlantern_v32.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.2",
+  "notes": "1-2 등불디펜스 전면 교체(판옥선 갑판·좌현/선수/우현 상륙·여명의 등불 항시 ON·등불 HP만·초 카운트다운 0·4파도) · 영웅 선택창 터치 수리(20:9 좌표 오프셋) · 영웅 머리 위 HP 바(하단 고정 HP 바 폐지) · 1-1 등불 1초 이내 점화/30초 수명 · 슬림 청은·옥백 검기 · TRUE 8방향 자세+조준 · 판옥선 레이어 셰이더(Normal·Roughness·SSS·Volumetric·Rain·Grading)",
   "force": false
 }
