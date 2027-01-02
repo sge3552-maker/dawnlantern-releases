@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.0/dawnlantern_v300.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.0",
-  "notes": "v3.0 '진짜 재미' 리부트 — 레벨업 즉시 3택 카드(+황금 진화 카드 6종) · 등불 = 영구 불꽃 결계 성소(반경 120px 공속+35%·쿨−15%·범위+20% · 5/5 황금 격발 + 진화 상자) · 타격감 ×2 복구 · 시원한 중간 시야 1.40× · TRUE 8방향 이동·자세·검기(발밑 8방향 나침반) · 돌진귀/원거리귀/정예 거귀 예고 패턴 · 보스 딜타임 · EN/KO 토글 · 자동 업데이트",
+  "versionCode": 40,
+  "versionName": "3.0.1",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.1/dawnlantern_v301.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.1",
+  "notes": "v3.0.1 — 등불 시스템 전면 삭제(점화·수명·방향 화살표·등불 패배·HUD 칩·결계·등불 검기 0) · 1-2 파도 결전(4웨이브+최종 대장) · 모바일 렉 제거(동시 가산 VFX 하드캡 16=풀 8+8 재사용 · 수명 0.38/0.45s · 파티클 상한 · 화면 밖 컬링 · 적 상한 39 · 분리 공간 그리드) · 레벨업 10~15초 리밸런싱(첫 10.6s·평균 13.4s) · 넓은 스크롤 수묵 전장 2560×2560(강+다리 3관문·성문 벽·기둥/바위 엄폐·폭발 항아리·치유 우물·진화 상자) · TRUE 8방향·진화 6종·저스트 회피·EN/KO 유지 · 자동 업데이트",
   "force": false
 }
