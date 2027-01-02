@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "2.9.7",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.7/dawnlantern_v37.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.7",
-  "notes": "$0 캐릭터·적·보스 HD-2D 페인팅 스프라이트 완전 리마스터: 이순신(idle+검격 4프레임) · 일반 적 4종 · 1-3 먹귀 군주 인월드 4프레임(원화·초상 100% 일치) · 무기 손 착용 보정",
+  "versionCode": 38,
+  "versionName": "2.9.8",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.8/dawnlantern_v38.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.8",
+  "notes": "「그냥 등불」 복귀(사각 제등 폐기 · 단순한 둥근 등불 52px · 화이트아웃 0) · 등불 위치 표시 복구(꺼짐 = 점화 원+게이지 호+「점화 N%」) · 남은 대기 시간 복구(등불 위 잔불 배지 = 남은 초 30→0 · 6초 미만 경고 · HUD 등불 칩 남은 초/점화%/꺼짐) · 화면 밖 등불 오프스크린 화살촉 「N호 · M초」 · 자동 업데이트",
   "force": false
 }
