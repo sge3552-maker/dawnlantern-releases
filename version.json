@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "3.0.2",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.2/dawnlantern_v302.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.2",
-  "notes": "v3.0.2 — 이순신 3대 해전 맵(한산도·명량·노량 2560×2560 페인팅 원화 + 보행 마스크, 바다·난간 통행 불가) · 난이도 NORMAL·NIGHTMARE·HELL 3단만(공성전·등불 0) · 이순신 TRUE 8방향 32프레임 보행 사이클 + 먹귀 4종 보행 · 스킬 카드 아이콘 12종 = 실제 VFX 프레임 1:1 · '전체 보기 / Full Map' 버튼 라벨 · 자동 업데이트",
+  "versionCode": 42,
+  "versionName": "3.0.3",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.3/dawnlantern_v303.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.3",
+  "notes": "v3.0.3 — 국악·타악 합성 전투 음향(SFX 14종 + 장단·가야금 전투 BGM) & HUD 음악/효과음 토글 · 스타일 콤보 랭크 D→C→B→A→S→SSS(랭크 업 배너·방향성 넉백·황금 치명타 섬광·큰 크리 숫자·피격 리셋) · 1-3 먹귀 군주 24프레임 보행·예고·내려찍기 모션 · 해전 3맵 대기 연출(해무·물보라·불씨 ≤24) · 죽은 스텁 정리 · 자동 업데이트",
   "force": false
 }
