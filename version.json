@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "3.0.3",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.3/dawnlantern_v303.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.3",
-  "notes": "v3.0.3 — 국악·타악 합성 전투 음향(SFX 14종 + 장단·가야금 전투 BGM) & HUD 음악/효과음 토글 · 스타일 콤보 랭크 D→C→B→A→S→SSS(랭크 업 배너·방향성 넉백·황금 치명타 섬광·큰 크리 숫자·피격 리셋) · 1-3 먹귀 군주 24프레임 보행·예고·내려찍기 모션 · 해전 3맵 대기 연출(해무·물보라·불씨 ≤24) · 죽은 스텁 정리 · 자동 업데이트",
+  "versionCode": 43,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.1.0/dawnlantern_v310.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.1.0",
+  "notes": "v3.1.0 — 조선 수군 유물 6종 영구 성장(user://dl_meta.json · 거북선 판자 +12% 생명력 · 판옥선 노 +10% 이동 · 청동 화포 인장 +15% 치명 피해 · 옥 나침반 +15% 자석 · 환두대도 검유 +12% 베기 속도 · 충무공 장막기 시작 스킬 +1) · 홈 유물 거치대 배너+서랍 EN/KO · STAGE CLEAR RUN SUMMARY 카드(최고 콤보 랭크·처치·클리어 시간·유물) · NEXT BATTLE 1-1 한산도→1-2 명량→1-3 노량 직행 체인 · 출전 라벨/최고 기록 수리 · 자동 업데이트",
   "force": false
 }
