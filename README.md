@@ -5,6 +5,6 @@ DawnLantern (v2.x) Android APK release assets and the in-game auto-update manife
 - `version.json` — read by the app at launch:
   `https://raw.githubusercontent.com/sge3552-maker/dawnlantern-releases/main/version.json`
 - Manifest fields: `versionCode`, `versionName`, `apkUrl`, `releaseUrl`, `notes`, `force`
-- Current: v2.4.0 (versionCode 24)
+- Current: v4.3.0 (versionCode 49)
 
 Download: see the Releases page.

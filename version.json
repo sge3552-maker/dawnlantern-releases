@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "4.2.0",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v4.2.0/dawnlantern_v420.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v4.2.0",
-  "notes": "v4.2.0 — 평지 수묵 초원(3840×3840·고저차 0%·난간 0%) · 프리베이크 4색 수묵 아틀라스(주인공 192×192 21f·도깨비 128×128 12f+반전·_draw 막대기 0) · 붓터치 초승달 검기 512px progress 셰이더(외경 75.7%폭·두께 77.3px·테이퍼 14.7:1·잔상 2프레임) · 별가시 12/14/16가시 스파크(코어 #FF4236·히트스톱 33/66/100ms·펀치·넉백 24px) · 도깨비 30초 동시 40마리 도넛 스포너(하드캡 90) · 상단 HUD 62.2px(6.48%)·중앙 JUST DODGE 제거→상단 슬림 띠 · 원경 안개·비네트 레이어 · Gemini Ultra QA 18개 P0 이식 (vc48, $0)",
+  "versionCode": 49,
+  "versionName": "4.3.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v4.3.0/dawnlantern_v430.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v4.3.0",
+  "notes": "v4.3.0 — 북극성 30초 룩 전면 이식: 상단 슬림 수묵 HUD(달+실시간 연속 카운트다운·수묵 해골 처치 필·Lv·스킬 4칸)+단일 원형 회피 · JUST DODGE 별가시 고리 8개 정돈 · 3택 수묵 카드(뇌격/화공/산탄)→뇌화 폭풍(황금 번개+불기둥 폭격) · 112초 거대 뿔 먹귀 군주(주홍 발톱 예고→돌진→2페이즈 탄막 16발)→최후의 황금 일섬→황금 여명 피날레(먹빛 하늘 갈라짐·꽃 0) · 국악 타악 액션 SFX 7종 · 미사용 레거시 에셋 정리로 APK 53.35MB(여유 11.65MB) (vc49, $0)",
   "force": false
 }
