@@ -3,6 +3,6 @@
   "versionName": "3.0.0",
   "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.0/dawnlantern_v300.apk",
   "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.0",
-  "notes": "v3.0 '진짜 재미' 리부트 — 레벨업 즉시 3택 카드(+황금 진화 카드 6종) · 등불 = 영구 불꽃 결계 성소(반경 120px 공속+35%·쿨−15%·범위+20% · 5/5 황금 격발 + 진화 상자) · 타격감 ×2 복구(3연타 히트스톱 90ms · 저스트 회피 슬로모션 0.28s ×2.6) · 시원한 중간 시야 1.40× · 돌진귀/원거리귀/정예 거귀 예고 패턴 · 보스 딜타임 · EN/KO 토글 · 자동 업데이트",
+  "notes": "v3.0 '진짜 재미' 리부트 — 레벨업 즉시 3택 카드(+황금 진화 카드 6종) · 등불 = 영구 불꽃 결계 성소(반경 120px 공속+35%·쿨−15%·범위+20% · 5/5 황금 격발 + 진화 상자) · 타격감 ×2 복구 · 시원한 중간 시야 1.40× · TRUE 8방향 이동·자세·검기(발밑 8방향 나침반) · 돌진귀/원거리귀/정예 거귀 예고 패턴 · 보스 딜타임 · EN/KO 토글 · 자동 업데이트",
   "force": false
 }
