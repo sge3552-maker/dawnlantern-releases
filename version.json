@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "2.9.8",
-  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v2.9.8/dawnlantern_v38.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v2.9.8",
-  "notes": "「그냥 등불」 복귀(사각 제등 폐기 · 단순한 둥근 등불 52px · 화이트아웃 0) · 등불 위치 표시 복구(꺼짐 = 점화 원+게이지 호+「점화 N%」) · 남은 대기 시간 복구(등불 위 잔불 배지 = 남은 초 30→0 · 6초 미만 경고 · HUD 등불 칩 남은 초/점화%/꺼짐) · 화면 밖 등불 오프스크린 화살촉 「N호 · M초」 · 자동 업데이트",
+  "versionCode": 39,
+  "versionName": "3.0.0",
+  "apkUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/download/v3.0.0/dawnlantern_v300.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/dawnlantern-releases/releases/tag/v3.0.0",
+  "notes": "v3.0 '진짜 재미' 리부트 — 레벨업 즉시 3택 카드(+황금 진화 카드 6종) · 등불 = 영구 불꽃 결계 성소(반경 120px 공속+35%·쿨−15%·범위+20% · 5/5 황금 격발 + 진화 상자) · 타격감 ×2 복구(3연타 히트스톱 90ms · 저스트 회피 슬로모션 0.28s ×2.6) · 시원한 중간 시야 1.40× · 돌진귀/원거리귀/정예 거귀 예고 패턴 · 보스 딜타임 · EN/KO 토글 · 자동 업데이트",
   "force": false
 }
